@@ -1,0 +1,23 @@
+Marvel Spaces — website photos (free stock)
+
+License: Unsplash License (unsplash.com/license) and Pexels License (pexels.com/license).
+Both allow free commercial use on websites; attribution is not required.
+Do not resell the photos as-is or imply the photographers endorse Marvel Spaces.
+
+File  ->  source
+
+hero-1.jpg               2400x1200  https://images.unsplash.com/photo-1600585154340-be6161a56a0c
+about-building.jpg       800x1000  https://www.pexels.com/photo/323705/
+about-villa.jpg          1000x1000  https://images.unsplash.com/photo-1613490493576-7fde63acd811
+about-1.jpg              700x900  https://images.unsplash.com/photo-1494526585095-c41746248156
+about-2.jpg              700x900  https://images.unsplash.com/photo-1600573472550-8090b5e0745e
+about-3.jpg              700x900  https://images.unsplash.com/photo-1600607687939-ce8a6c25118c
+vision-1.jpg             900x800  https://images.unsplash.com/photo-1580587771525-78b9dba3b914
+vision-2.jpg             900x800  https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf
+core-competencies.jpg    2000x800  https://www.pexels.com/photo/1546168/
+cta-banner.jpg           2000x600  https://images.unsplash.com/photo-1486325212027-8081e485255e
+
+Not included on purpose (use the client's real files):
+  tamhini-1.jpg, tamhini-2.jpg, tamhini-3.jpg  - photos of the client's featured project
+  layout-map.jpg                                - the project's real site layout / map
+  shop-act.jpg                                  - the client's real licence certificate
