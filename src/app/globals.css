@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  /* Marvel Spaces: midnight navy and brushed gold, taken from the logo.
+     brand-50…200 are soft champagne tints for light panels;
+     brand-500…900 are the navy shades used for text, buttons and dark sections. */
+  --color-brand-50: #faf6ec;
+  --color-brand-100: #f2e8cf;
+  --color-brand-200: #e3cf9c;
+  --color-brand-500: #2b3d63;
+  --color-brand-600: #14233f;
+  --color-brand-700: #0f1b33;
+  --color-brand-800: #0c162b;
+  --color-brand-900: #0a1224;
+  --color-surface: #f6f4ef;
+  --color-sage: #ece8df;
+  --color-ink: #12151c;
+  --color-muted: #5e6270;
+  --color-footer: #070e1c;
+  --color-gold: #c8a14a;
+  --color-gold-light: #e2c47a;
+  /* Gold dark enough for text and focus rings on light backgrounds */
+  --color-gold-deep: #8a6a24;
+
+  --font-sans: var(--font-brand), ui-sans-serif, system-ui, sans-serif;
+
+  --animate-marquee: marquee 35s linear infinite;
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+@utility container-x {
+  width: 100%;
+  max-width: 82rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 768px) {
+    padding-inline: 2rem;
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold-deep);
+    outline-offset: 2px;
+  }
+  /* On navy sections the brighter gold reads better */
+  .bg-brand-900 :focus-visible,
+  .bg-brand-800 :focus-visible,
+  .bg-footer :focus-visible {
+    outline-color: var(--color-gold);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-600 px-6 py-2.5 font-medium text-white transition-colors hover:bg-brand-700 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  /* Gold button for dark backgrounds (hero, banners) */
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-2.5 font-medium text-brand-900 transition-colors hover:bg-gold-light disabled:opacity-60;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-brand-600 px-6 py-2.5 font-medium text-brand-600 transition-colors hover:bg-brand-50 disabled:opacity-60;
+  }
+  .section-title {
+    @apply text-3xl font-medium tracking-tight md:text-4xl;
+  }
+  .field-label {
+    @apply block text-xs font-medium text-ink/80;
+  }
+  .field-input {
+    @apply mt-1 w-full border-0 border-b border-black/20 bg-transparent px-0 py-2 text-ink placeholder:text-muted/70 focus:border-brand-600 focus:outline-none;
+  }
+  /* Admin form inputs */
+  .admin-input {
+    @apply mt-1 w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 focus:outline-none;
+  }
+  .admin-label {
+    @apply block text-sm font-medium text-gray-700;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee { animation: none; }
+}
