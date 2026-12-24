@@ -2,7 +2,7 @@ import { HeroSlider } from "@/components/home/HeroSlider";
 import { AboutPreview } from "@/components/home/AboutPreview";
 import { ProjectShowcase } from "@/components/home/ProjectShowcase";
 // import { TamhiniSection } from "@/components/home/TamhiniSection";
-import { LayoutSection } from "@/components/home/LayoutSection";
+// import { LayoutSection } from "@/components/home/LayoutSection";
 import { Associates } from "@/components/shared/Associates";
 import { Services } from "@/components/shared/Services";
 import { CtaBanner } from "@/components/shared/CtaBanner";
@@ -29,7 +29,7 @@ export default async function HomePage() {
       <Services />
       <ProjectShowcase properties={items} />
       {/* <TamhiniSection /> */}
-      <LayoutSection />
+      {/* <LayoutSection /> */}
       <CtaBanner
         title="Experience Tamhini Valley in Person"
         description="A site visit lets you experience the landscape, explore the property and speak directly with our team."
